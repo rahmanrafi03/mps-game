@@ -1,0 +1,7 @@
+/node_modules
+/.claude
+CLAUDE.md
+.env
+.mcp.json
+/docs
+.idea
